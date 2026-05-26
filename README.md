@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Sierra 👋
 
-<!--
-**svhorton27/svhorton27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Analyst and BI Developer with experience in analytics, reporting, data visualization, and data pipeline workflows. My background combines data science, operational analytics, and business intelligence to help organizations turn complex data into clear, actionable insights.
 
-Here are some ideas to get you started:
+## What I Work With
+- Data Analytics & Visualization
+- Power BI Development
+- Python & R Programming
+- SQL & Data Modeling
+- Machine Learning & Statistical Analysis
+- Education & Operational Data Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Movie Recommender System
+- Student Social Media Addiction Analysis
+- Weather Data Application
+- Data Mining & Machine Learning Projects
+- Power BI Dashboard Case Studies
+
+## Tools & Technologies
+Python • R • SQL • Power BI • Pandas • scikit-learn • Git • Jupyter Notebook
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/sierravhorton
