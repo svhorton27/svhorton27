@@ -10,6 +10,3 @@
 
 ## Tools & Technologies
 Python • R • SQL • Power BI • Pandas • scikit-learn • Git • Jupyter Notebook
-
-## Connect With Me
-- LinkedIn: www.linkedin.com/in/sierravhorton
