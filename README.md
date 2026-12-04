@@ -1,5 +1,4 @@
 ### I'm a data viz engineer. 
-I can build custom interactive applications, automation pipelines, and more!
 
 ## What I Work With
 - Data Analytics & Visualization
